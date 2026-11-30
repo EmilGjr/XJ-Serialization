@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<cereal>
+	<documents size="dynamic">
+		<value0>
+			<type>JSON</type>
+			<id>DOC-002</id>
+			<title>Net Project analyzed</title>
+			<author>Admin</author>
+			<date>2026-10-20</date>
+			<status>Draft</status>
+			<version>1,0</version>
+		</value0>
+		<value1>
+			<type>XML</type>
+			<id>DOC-001</id>
+			<title>Enterprise Data Schema</title>
+			<author>Admin</author>
+			<date>2026-10-20</date>
+			<status>Draft</status>
+			<version>1,0</version>
+		</value1>
+		<value2>
+			<type>JSON</type>
+			<id>DOC-003</id>
+			<title>Microservices Config</title>
+			<author>Admin</author>
+			<date>2026-10-20</date>
+			<status>Draft</status>
+			<version>1,0</version>
+		</value2>
+	</documents>
+</cereal>
+

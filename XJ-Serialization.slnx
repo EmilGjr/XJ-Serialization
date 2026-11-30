@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="XJ-Serialization/XJ-Serialization.vcxproj" Id="cd537074-e85c-44b7-92d3-9df6fe836247" />
+</Solution>

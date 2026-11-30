@@ -1,0 +1,31 @@
+{
+    "documents": [
+        {
+            "type": "JSON",
+            "id": "DOC-002",
+            "title": "Net Project analyzed",
+            "author": "Admin",
+            "date": "2026-10-20",
+            "status": "Draft",
+            "version": "1,0"
+        },
+        {
+            "type": "XML",
+            "id": "DOC-001",
+            "title": "Enterprise Data Schema",
+            "author": "Admin",
+            "date": "2026-10-20",
+            "status": "Draft",
+            "version": "1,0"
+        },
+        {
+            "type": "JSON",
+            "id": "DOC-003",
+            "title": "Microservices Config",
+            "author": "Admin",
+            "date": "2026-10-20",
+            "status": "Draft",
+            "version": "1,0"
+        }
+    ]
+}
